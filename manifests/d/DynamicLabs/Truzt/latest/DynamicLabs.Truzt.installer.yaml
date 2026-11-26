@@ -1,5 +1,5 @@
 PackageIdentifier: DynamicLabs.Truzt
-PackageVersion: 2.9.5
+PackageVersion: 2.9.6
 InstallerType: nullsoft
 Scope: machine
 InstallModes:
@@ -13,7 +13,7 @@ Dependencies:
     - PackageIdentifier: Microsoft.EdgeWebView2Runtime
 Installers:
   - Architecture: x64
-    InstallerUrl: https://pkgs.truzt.lk/release/v2.9.5/Truzt-2.9.5-setup.exe
-    InstallerSha256: C9068902AEF6EFDC1BD532E8277D7BD045663AEA8AF3F5A34BD232D90D8C4BDB
+    InstallerUrl: https://pkgs.truzt.lk/release/v2.9.6/Truzt-2.9.6-setup.exe
+    InstallerSha256: 3C1766ECED5C8EB98A98AA1C8BBD81CC38E8F7AA68258D3DEE0378934AF7E65E
 ManifestType: installer
 ManifestVersion: 1.6.0
