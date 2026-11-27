@@ -1,0 +1,6 @@
+# Written by the PosOne-Desktop-Client release (docs/release.md 4). Do not edit by hand.
+PackageIdentifier: DynamicLabs.PosOne
+PackageVersion: 1.0.0-rc.7
+DefaultLocale: en-US
+ManifestType: version
+ManifestVersion: 1.6.0
