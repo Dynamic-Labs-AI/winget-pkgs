@@ -1,0 +1,19 @@
+PackageIdentifier: DynamicLabs.Truzt
+PackageVersion: 2.11.0
+InstallerType: nullsoft
+Scope: machine
+InstallModes:
+  - interactive
+  - silent
+  - silentWithProgress
+# The v0.75.0+ Wails UI renders through Edge WebView2. The NSIS installer also
+# bootstraps it, but declaring it lets WinGet install the runtime up front.
+Dependencies:
+  PackageDependencies:
+    - PackageIdentifier: Microsoft.EdgeWebView2Runtime
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://pkgs.truzt.lk/release/v2.11.0/Truzt-2.11.0-setup.exe
+    InstallerSha256: 2D08CC7C0DE064D02F9000CBBA54C4A6F26735416219099AC562795CE6A31EA0
+ManifestType: installer
+ManifestVersion: 1.6.0
